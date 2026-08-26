@@ -25,7 +25,7 @@ A full-stack web application built to streamline the quarterly reporting process
 | Project | Description |
 |---|---|
 | [**RAG Learning Pipeline**](https://github.com/gaganB2/AI-Applications) | Built a basic end-to-end Retrieval-Augmented Generation (RAG) pipeline for querying custom text documents. Implemented document chunking, embeddings, cosine similarity retrieval, and vector search using Python, ChromaDB, nomic-embed-text, and local Ollama LLMs. |
-| [**Local AI Chat Client**](https://github.com/gaganB2/html-files) | Built a dependency-free frontend client using Vanilla JS and the Ollama REST API, implementing `ReadableStream` for real-time HTTP token streaming and local session management. |
+| [**Local AI Chat Client**](https://github.com/gaganB2/html-files/tree/main/frontend_ollama_gemma) | Built a dependency-free frontend client using Vanilla JS and the Ollama REST API, implementing `ReadableStream` for real-time HTTP token streaming and local session management. |
 
 ### Data Visualization & Frontend Engineering
 
